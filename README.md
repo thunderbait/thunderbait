@@ -57,12 +57,10 @@ motto:     "if I do it twice, I automate it"
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=thunderbait&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=thunderbait&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thunderbait&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=thunderbait&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thunderbait&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true" width="100%" alt="Contribution graph" />
 
 </div>
 
